@@ -1,7 +1,7 @@
 export default function Footer() {
   return (
     <footer style={styles.footer}>
-      © 2026 Dr. Becker. All rights reserved.
+      © 2026 Dr. William Li. All rights reserved.
     </footer>
   )
 }

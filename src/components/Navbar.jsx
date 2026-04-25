@@ -1,7 +1,7 @@
 export default function Navbar() {
   return (
     <nav style={styles.nav}>
-      <h2 style={styles.logo}>Dr. Becker</h2>
+      <h2 style={styles.logo}>Dr. Willian Li</h2>
 
       <div style={styles.links}>
         <a href="#">Home</a>
